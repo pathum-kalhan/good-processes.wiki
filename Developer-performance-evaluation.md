@@ -1,5 +1,3 @@
-# Software engineer performance
-
 ## 3 pillars of a Software engineer
 1. Technical skills
 1. Problem-solving and analytical skills
