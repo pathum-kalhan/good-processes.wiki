@@ -26,14 +26,14 @@ _"What measures improve."_
 1. Medium - 2
 1. Low - 1
 
-Every six months developer has a 100 score in the beginning. It will reduce based on the severity weight when he introduces bugs to the system. After six months developer's performance will evaluate based on the score value.
+Every six months developer has a 100 score in the beginning. It will reduce based on the severity weight when he introduces bugs to the project. After six months developer's performance will evaluate based on the score value.
 * Below 15 - Poor
 * Below 35 - Need to improve
 * Between 35 - 50 - Normal
 * Between 50 -75 - Good
 * Above 75 - Excellent
 
-**7 points will added to everyone if meet the sprint dead line.**
+**7 points will be added to everyone if meet the sprint deadline.**
 
 **Each individual's performance report will send to the management after every sprint**
 
