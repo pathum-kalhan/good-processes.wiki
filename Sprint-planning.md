@@ -8,6 +8,10 @@
 * UI designer is responsible for design the right UI.
 * Developers, Tech lead responsible for Wireframes and process diagrams.
 
+### Types of diagrams
+
+![](https://d3n817fwly711g.cloudfront.net/uploads/2012/02/UML-Diagram-types-1-1024x658.png)
+
 ## Sprint
 1. The time for a sprint is 20 working days. (20*8 = 160 hours)
 1. Tasks will be allocated only 85% of the time. (17 days)
